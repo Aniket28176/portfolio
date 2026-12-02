@@ -3,7 +3,7 @@ import React from 'react';
 
 const Skills = () => {
   return (
-    <div
+    <section
       id="skills"
       className=" text-white px-4 sm:px-6 md:px-12 py-16"
     >
@@ -107,7 +107,7 @@ const Skills = () => {
         </div>
 
       </div>
-    </div>
+    </section>
   );
 };
 
