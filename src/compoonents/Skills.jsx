@@ -100,8 +100,7 @@ const Skills = () => {
 
             <br /><br />
 
-            I consistently solve coding challenges on <b>LeetCode</b>
-            to strengthen my algorithmic thinking and prepare
+            I consistently solve coding challenges on <b>LeetCode</b> to strengthen my algorithmic thinking and prepare
             for technical interviews.
           </p>
         </div>

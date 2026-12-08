@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { Github, ExternalLink } from 'lucide-react';
 
@@ -10,8 +9,8 @@ const projects = [
     description:
       "A MERN stack e-commerce platform for shopping bags, featuring user authentication, product browsing, cart management, discounts, checkout, and an admin dashboard.",
     technologies: ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
-    github: "",
-    live: ""
+    github: "https://github.com/Aniket28176/BagVerse",
+    live: "https://bag-verse-chi.vercel.app/"
   },
 
   {
@@ -21,8 +20,8 @@ const projects = [
     description:
       "An AI-powered resume builder that analyzes job descriptions, user information, and uploaded resumes to generate ATS-friendly resumes.",
     technologies: ["React", "Node.js", "Express", "MongoDB", "AI API"],
-    github: "",
-    live: "https://resume-iq-black-seven.vercel.app/login"
+    github: "https://github.com/Aniket28176/ResumeIQ",
+    live: "https://resume-iq-black-seven.vercel.app/"
   },
 
   {
@@ -32,8 +31,8 @@ const projects = [
     description:
       "An AI-powered application that reviews source code, identifies potential issues, and provides suggestions to improve code quality and readability.",
     technologies: ["React", "Node.js", "Express", "Gemini API"],
-    github: "",
-    live: ""
+    github: "https://github.com/Aniket28176/Code-Reviewer",
+    live: "https://code-reviewer-ashen.vercel.app/"
   },
 
   {
@@ -43,20 +42,30 @@ const projects = [
     description:
       "An expense management application designed to track income and expenses, organize transactions, and help users monitor their spending.",
     technologies: ["React", "Node.js", "Express", "MongoDB"],
-    github: "",
-    live: ""
+    github: "https://github.com/Aniket28176/Expance-Traker",
+    live: "https://expance-traker-theta.vercel.app/"
   },
 
   {
-    title: "Heart Disease Prediction",
-    category: "Machine Learning",
-    image: "heart.png",
-    description:
-      "A machine learning project that analyzes patient-related health attributes to predict the likelihood of heart disease using classification algorithms.",
-    technologies: ["Python", "Pandas", "NumPy", "Scikit-learn"],
-    github: "",
-    live: ""
-  }
+  title: "Gold Price Prediction",
+  category: "Machine Learning",
+  image: "goldpricePred.jpeg",
+  description:
+    "A machine learning project that predicts gold prices using historical market data, technical indicators, and regression algorithms to analyze price trends.",
+  technologies: ["Python", "Pandas", "NumPy", "Scikit-learn", "yFinance"],
+  github: "https://github.com/Aniket28176/GoldPricePrediction",
+  live: "https://goldpriceprediction-theta.vercel.app/"
+},
+{
+  title: "Wine Quality Prediction",
+  category: "Machine Learning",
+  image: "winequality.jpeg",
+  description:
+    "A machine learning project that predicts wine quality based on physicochemical properties using classification algorithms and model evaluation techniques.",
+  technologies: ["Python", "Pandas", "NumPy", "Scikit-learn", "SVC", "FastAPI"],
+  github: "https://github.com/Aniket28176/wineQualityPrediction",
+  live: "https://winequalityprediction-psi.vercel.app/"
+}
 ];
 
 const Projects = () => {
@@ -173,4 +182,3 @@ const Projects = () => {
 };
 
 export default Projects;
-
